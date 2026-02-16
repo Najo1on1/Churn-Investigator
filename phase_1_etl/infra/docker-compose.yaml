@@ -1,0 +1,17 @@
+services:
+  neo4j:
+    image: neo4j:latest
+    container_name: neo4j_churn
+    ports:
+      - "7474:7474" # HTTP for Browser
+      - "7687:7687" # Bolt for Python connection
+    environment:
+      - NEO4J_AUTH=neo4j/password123
+      - NEO4J_PLUGINS=["apoc"] # Good to have for data enrichment
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+
+volumes:
+  neo4j_data:
+  neo4j_logs:

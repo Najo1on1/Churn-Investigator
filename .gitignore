@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+venv_hud/
+venv_agent/
+venv_etl/
+.env
+
+# Databases & Data
+*.db
+*.db-journal
+*.sqlite3
+data/*.xlsx
+data/*.csv
+data/*.db
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
